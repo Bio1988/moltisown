@@ -8,16 +8,6 @@ alwaysApply: true
 Rust version of openclaw ([docs](https://docs.openclaw.ai), [code](https://github.com/openclaw/openclaw)).
 All code must have tests with high coverage. Always check for security.
 
-## OpenSpec — Harte Workflow-Pflicht (Spec-Driven Development)
-
-**JEDE Implementierungsarbeit MUSS dem OpenSpec-Workflow folgen. Keine Ausnahmen.**
-
-1. **Spec vor Code:** Vor jeder Implementierung muss ein Spec-Dokument im `openspec/`-Verzeichnis existieren.
-2. **Kein Spec = Kein Code.** Wenn es keinen Spec-Eintrag gibt, wird nichts gebaut.
-3. **Spec schlägt Code.** Code-Drift von der Spec ist ein Bug — Code anpassen, nicht Spec ignorieren.
-4. **Kein Feature-Creep.** Nur was in der aktuellen Spec steht wird implementiert.
-5. **Spec-Dokumente:** `openspec/` → Markdown, versioniert mit Git → `proposed → accepted → in-progress → done`
-
 ## Cargo Features
 
 Enable new feature flags **by default** in `crates/cli/Cargo.toml` (opt-out, not opt-in):
